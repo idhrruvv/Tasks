@@ -1,0 +1,6 @@
+Create an input field that fetches and shows search suggestions.
+Requirements:
+Use https://dummyjson.com/users API
+Search by first name (case-insensitive)
+Show dropdown below input
+Clicking a result logs full user object to console

@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+}
+
+.container {
+    border: 1px solid black;
+    width: 350px;
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    gap: 10px;
+    background-color: black;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+button {
+    height: 60px;
+    font-size: 24px;
+    border: none;
+    border-radius: 10px;
+    background-color: orange;
+    cursor: pointer;
+    width: 70px;
+}
+
+button:hover {
+    background-color: darkorange;
+}
+
+#num {
+    margin-top: 20px;
+    width: 90%;
+    height: 50px;
+    font-size: 24px;
+    margin-bottom: 15px;
+    text-align: right;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #eee;
+    border: none;
+}

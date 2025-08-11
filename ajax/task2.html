@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+         <input type="text" name="fname" id="fname" onkeypress="validate()" placeholder="Enter your firstname">
+         <input type="text" name="lname" id="lname" placeholder="Enter your firstname">
+    </form>
+    <script>
+        function validate()
+        {
+            var a = document.getElementById("fname");
+            //var b = document.getElementById("lname").value;
+            if(a.value.length >=3)
+            {
+                document.getElementById("lname").style.display = "none";
+                a.style.display="none";
+            }
+        }
+    </script>
+</body>
+</html>

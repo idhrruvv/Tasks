@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        table
+        {
+            border:solid black 1px;
+            width:80%;
+        }
+        tr,th{
+            padding: 20px;
+        }
+        button
+        {
+            width: 50%;
+            margin-bottom: 20px;
+            height: 30px;
+        }
+    </style>
+    <form action="" autocomplete="off" name="myform">
+        <table>
+            <tr align="center">
+                <td><h1>Form validation</h1></td>
+            </tr>
+            <hr>
+            <tr>
+                <th>EMail</th>
+                <td><input type="email" placeholder="enter email" required></td>
+            </tr>
+
+            <tr>
+                <th>password</th>
+                <td><input type="password" placeholder="Enter password" id="pass" required></td>
+            </tr>
+
+            <tr>
+                <th> confirm password</th>
+                <td><input type="password" placeholder="Enter confirm password" id="cpass" required></td>
+            </tr>
+
+            <tr>
+                <th>Gender</th>
+                <td><input type="radio" name="gender" >Male</td>
+                <td><input type="radio" name="gender">Female</td>
+            </tr>
+
+            <tr>
+                <th>Hobbies</th>
+                <td><input type="checkbox" name="Reading" id="read" value="Reading">Reading</td>
+                <td><input type="checkbox" name="sporrts" id="sport" value="sports">Sports</td>
+                <td><input type="checkbox" name="Coding" id="code" value="Coding">Coding</td>
+            </tr>
+
+            <tr>
+                <th>Country</th>
+                <td><select name="country" id="">
+                    <option value="select">--select country--</option>
+                    <option value="india">India</option>
+                    <option value="USA">USA</option>
+                    <option value="UK">UK</option>
+                </select></td>
+            </tr>
+
+            <tr align="center">
+                <td><button type="submit" onclick="validate()" id="submit">Submit</button></td>
+            </tr>
+        </table>
+    </form>
+    <script>
+        function validate(){
+            var a = document.getElementById('pass').value;
+            var b = document.getElementById('cpass').value;
+            if(a === b)
+                {
+                    
+                    //alert("thanks!");
+                    
+                }
+                else
+                {
+                    alert("password and confirm password should be same");
+                }
+
+                // var read = document.getElementById("read").value;
+                // var sport = document.getElementById("sport").value;
+                // var code = document.getElementById("code").value;
+
+                const form = document.forms['myform'];
+                const read = form['read'].checked;
+                const sport = form['sport'].checked;
+                const code = form['code'].checked;
+                
+                if(!read && !sport && !code)
+                    {
+                        alert("atleast one hobby should be selected");
+                    }
+                    else
+                    {
+                        window.location = "task2.html";                
+                        //alert("you have selected hobbies");
+                    }
+                    alert("thanks");
+                return false;    
+            
+            }
+            
+    </script>
+</body>
+</html>

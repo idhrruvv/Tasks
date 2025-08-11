@@ -1,0 +1,56 @@
+.search-input{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 40px;
+    margin-top: 50px;
+}
+#input{
+    height: 30px;
+    width: 10%;
+    font-size: 20px;
+    box-shadow: 1px 1px 1px 1px gray;
+}
+#input:hover{
+    cursor: pointer;
+    width: 35%;
+    font-size: 20px;
+    box-shadow: 1px 1px 1px 1px gray;   
+}
+table
+{
+    border-collapse: collapse;
+    border: solid black 1px;
+    height: 50px;
+    width: 500px;
+    background-color: rgb(240, 238, 234);
+    font-size: 20px;
+    text-align: center;
+    color: black;
+    box-shadow: 1px 1px 1px 1px gray;
+    font-family: Arial, Helvetica, sans-serif;
+}
+th,tr{
+    border: solid black 1px;
+}
+.tabledata{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.submitbtn
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+button
+{
+    font-size: 20px;
+    height: 40px;
+    width: 200px;
+}
+

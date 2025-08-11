@@ -1,0 +1,44 @@
+.goal
+{
+   margin-top:50px;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap:10px;
+    box-shadow: 1px 1px 1px 1px #5e5d5d;
+    padding: 20px;
+    width:50%;
+    border-radius:10px;
+    margin-left:20%;
+    background-color: #e4dcdc;
+}
+.one
+{
+    box-shadow: 1px 1px 1px 1px #5e5d5d;
+    border: solid 1px black;
+    height: 100px;
+    width: 150px;
+    border-radius: 20px;
+    font-size: 30px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: white;
+}
+#start
+{
+    font-size: 30px;
+    color:red;
+    margin-left:25%;
+}
+#score
+{
+    font-size: 30px;
+    color:green;
+    margin-left: 25%;
+}
+button{
+    height: 40px;
+    width: 200px;
+    font-size: 30px;
+    background-color: rgb(255, 248, 221);
+}

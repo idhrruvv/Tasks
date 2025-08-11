@@ -1,0 +1,62 @@
+
+### ✅ **Task Title**: Travel Booking Form with Dynamic Fields
+
+---
+
+### 🎯 **Objective**:
+
+Create a travel booking form that allows users to choose their **travel type** (Flight, Train, Bus). 
+Based on the selected travel type, the form dynamically displays the relevant input fields (like airline, train number, bus operator).
+
+---
+
+### 🧩 **Form Fields**:
+
+1. **Name** – `input[type="text"]`
+
+2. **Email** – `input[type="email"]`
+
+3. **Travel Type** – `radio` buttons:
+
+   * Flight
+   * Train
+   * Bus
+
+4. **Dynamic Fields Based on Travel Type**:
+
+   * **If Flight** → show `Airline Name`, `Flight Number`
+   * **If Train** → show `Train Name`, `Train Number`
+   * **If Bus** → show `Bus Operator`, `Bus Number`
+
+5. **Date of Journey** – `input[type="date"]`
+
+6. **Submit Button**
+
+---
+
+### 🧠 **Logic (JS):**
+
+* When user selects a travel type, hide other inputs and show only the relevant ones using JavaScript.
+* Show a confirmation alert when the form is submitted.
+
+---
+
+### 🎨 **Visual Expectations (CSS):**
+
+* Card-style form in the center.
+* Use different background colors for each section.
+* Inputs styled with padding and transitions.
+
+---
+
+### 📂 File Structure:
+
+```
+/index.html
+/style.css
+/script.js
+```
+
+---
+
+Would you like the **full working code** for this dynamic travel booking form with HTML, CSS, and JavaScript?

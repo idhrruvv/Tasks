@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #tinput {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h3>select teacher type</h3>
+    <form action="">
+        <label for="">
+            <input type="radio" name="teacher" value="personal teacher" id="pt" onclick="show()">Personal teacher
+        </label>
+
+        <label for="">
+            <input type="radio" name="teacher" value="college teacher" id="ct" onclick="show()">college teacher
+        </label>
+
+        <div id="tinput"></div>
+    </form>
+    <script>
+        function show() {
+            const selected = document.querySelector('input[name="teacher"]:checked').value;
+            const input = document.getElementById("tinput");
+
+            if (selected === "personal teacher") {
+                input.innerHTML = `
+                <label for="">Enter your name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter personal teacher name">`;
+            }
+            else if (selected === "college teacher") {
+                const input = document.getElementById("tinput");
+                var xmlhttp = new XMLHttpRequest();
+                xmlhttp.onreadystatechange = function () {
+                    if (this.readyState == 4 && this.status == 200) {
+                        input.innerHTML=this.responseText;
+                    }
+                };
+                xmlhttp.open("GET","fetch_t.php",true);
+                xmlhttp.send();
+            }
+
+        }
+    </script>
+</body>
+
+</html>

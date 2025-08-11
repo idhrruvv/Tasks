@@ -1,0 +1,33 @@
+
+h1
+{
+    font-size: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:white;
+    background-color: teal;
+}
+.slider
+{
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    margin-left: 25%;
+}
+img{
+    border-radius: 10px;
+}
+button{
+    height: 40px;
+    width: 350px;
+    font-size: 30px;
+    background-color: #008e8e;
+    color: white;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: #019b9b;
+}
+.buttons
+{
+    margin-left: 25%;
+}

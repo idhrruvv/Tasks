@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Live User Search Dropdown</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 30px;
+    }
+
+    #search-box {
+      width: 300px;
+      padding: 10px;
+      font-size: 16px;
+    }
+
+    #suggestions {
+      width: 300px;
+      border: 1px solid #ccc;
+      border-top: none;
+      max-height: 200px;
+      overflow-y: auto;
+      background-color: white;
+      position: absolute;
+      z-index: 1000;
+    }
+
+    .suggestion-item {
+      padding: 10px;
+      cursor: pointer;
+    }
+
+    .suggestion-item:hover {
+      background-color: #f0f0f0;
+    }
+
+    .no-result {
+      padding: 10px;
+      color: red;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Live Search Dropdown (DummyJSON Users)</h2>
+  <input type="text" id="search-box" placeholder="Search by first name..." />
+  <div id="suggestions"></div>
+
+  <script>
+    const searchBox = document.getElementById("search-box");
+    const suggestionsBox = document.getElementById("suggestions");
+    let users = [];
+
+    // Fetch user data once when the page loads
+    async function fetchUsers() {
+      try {
+        const res = await fetch("https://dummyjson.com/users");
+        const data = await res.json();
+        users = data.users;
+      } catch (err) {
+        console.error("Failed to fetch users:", err);
+      }
+    }
+
+    // Filter and show suggestions
+    function showSuggestions(query) {
+      suggestionsBox.innerHTML = ""; // Clear previous suggestions
+
+      if (query.trim() === "") return;
+
+      const filtered = users.filter(user =>
+        user.firstName.toLowerCase().includes(query.toLowerCase())
+      );
+
+      if (filtered.length === 0) {
+        suggestionsBox.innerHTML = `<div class="no-result">No results found</div>`;
+        return;
+      }
+
+      filtered.forEach(user => {
+        const div = document.createElement("div");
+        div.classList.add("suggestion-item");
+        div.textContent = `${user.firstName} ${user.lastName}`;
+        div.onclick = () => {
+          console.log("Selected User:", user);
+          suggestionsBox.innerHTML = "";
+          searchBox.value = `${user.firstName} ${user.lastName}`;
+        };
+        suggestionsBox.appendChild(div);
+      });
+    }
+
+    // Listen to input changes
+    searchBox.addEventListener("input", (e) => {
+      showSuggestions(e.target.value);
+    });
+
+    // Initialize
+    fetchUsers();
+  </script>
+</body>
+</html>

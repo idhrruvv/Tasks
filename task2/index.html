@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch data</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Fetching Data With Table</h1>
+     <h3 align="center">Click Here to Fetch Data</h3>
+    <div class="button">
+       
+        <button onclick="getdata()">Fetching Data</button>
+    </div>
+    <div class="tablecontent">
+        <table id="table" style='border:solid white 1px;border-collapse: collapse;display: none;'>
+                <tr style='border:solid white 1px;'>
+                    <th style='border:solid white 1px;'>IP</th>
+                    <th style='border:solid white 1px;'>Hostname</th>
+                    <th style='border:solid white 1px;'>City</th>
+                    <th style='border:solid white 1px;'>Region</th>
+                    <th style='border:solid white 1px;'>Country</th>
+                    <th style='border:solid white 1px;'>Location</th>
+                    <th style='border:solid white 1px;'>Oraganization</th>
+                    <th style='border:solid white 1px;'>Postal</th>
+                    <th style='border:solid white 1px;'>TimeZone</th>
+                    <th style='border:solid white 1px;'>Readme</th>
+                </tr>
+
+                <tr style='border:solid white 1px;'>
+                    <th style='border:solid white 1px;' id="ip"></th>
+                    <th style='border:solid white 1px;' id="hostname"></th>
+                    <th style='border:solid white 1px;' id="city"></th>
+                    <th style='border:solid white 1px;' id="region"></th>
+                    <th style='border:solid white 1px;' id="country"></th>
+                    <th style='border:solid white 1px;' id="location"></th>
+                    <th style='border:solid white 1px;' id="org"></th>
+                    <th style='border:solid white 1px;' id="postal"></th>
+                    <th style='border:solid white 1px;' id="timezone"></th>
+                    <th style='border:solid white 1px;' id="readme"></th>
+                </tr>
+        </table>
+    </div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

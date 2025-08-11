@@ -1,0 +1,17 @@
+.container
+{
+    box-shadow: 1px 1px 1px 1px rgb(239, 234, 234);
+    padding: 20px;
+    text-align: center;
+    background-color:#f2ddcd;
+}
+#input{
+    height: 30px;
+    width: 40%;
+    font-size: 20px;
+}
+button{
+    height: 30px;
+    width: 200px;
+    margin-top: 20px;
+}

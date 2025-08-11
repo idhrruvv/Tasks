@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>    
+    <center>
+        <div class="container">
+                <div class="input">
+                <h1>WPM(Word per minute) Calculator</h1>
+                <hr>
+                <p id="quote" class="quotes">Click start for WPM</p>
+
+                <textarea name="input" id="inputquote" cols="30" rows="7" placeholder="Enter quotes here..."></textarea>
+            </div>
+        
+            <div class="submit">
+                <button id="startbtn">Start</button>
+                <button id="submitbtn" onclick="submission()">Submit</button>
+            </div>
+            <div class="result">
+                <h2>Result:</h2>
+                <p id="result"></p>
+            </div>
+        </div>
+    </center>
+    <script src="script.js"></script>
+</body>
+</html>

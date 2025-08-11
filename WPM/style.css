@@ -1,0 +1,54 @@
+body{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.container
+{
+    border: none;
+    box-shadow: 1px 1px 1px 1px #ec6905;
+    text-align: center;
+    border-radius:10px;
+    background-color:#f2ddcd;
+    width:50%;
+}
+#quote{
+
+    font-size: 25px;
+    color: chocolate;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+}
+.quotes{
+    margin-left: 100px;
+    width:80%;
+    height: 100px;
+    border:none;
+    box-shadow: 1px 0px 1px 1px #ea6a29;
+}
+#inputquote{
+    font-size: 20px;
+    font-weight: 900;
+    /*height: 150px;
+    width: 500px auto;*/
+    border-radius:none;
+    color:chocolate;
+    box-shadow: 1px 1px 1px 1px gray;
+    border:none;
+}
+button{
+    height: 40px;
+    width: 200px;
+    margin-top: 15px;
+    font-size: 20px;
+}
+button:hover{
+    background-color: #f0cbaf;
+}
+#result
+{
+    font-size: 20px;
+    color:green;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+}
